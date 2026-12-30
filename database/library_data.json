@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "project": "Library Management System (Project #101)",
+    "department": "Software Engineering Technology",
+    "university": "Punjab Tianjin University of Technology (PTUT)",
+    "supervisor": "Dr. Zaigham Mushtaq",
+    "liveStorageEngine": "Browser localStorage (key: ptut_lms_state_v1)",
+    "seedSourceFile": "src/data/seedData.ts",
+    "fineRatePKRPerDay": 20
+  },
+  "categories": [
+    "Software Engineering",
+    "Database Systems",
+    "Programming & Algorithms",
+    "Artificial Intelligence",
+    "Operating Systems & Networks",
+    "Mathematics & Discrete Structures",
+    "Pakistan & Islamic Studies"
+  ],
+  "students": [
+    {
+      "rollNo": "24-ST-072",
+      "name": "Muhammad Hamza Tariq",
+      "department": "Software Engineering Technology",
+      "semester": "5th Semester",
+      "contact": "+92 301 4458921",
+      "email": "24-st-072@ptut.edu.pk",
+      "joinedDate": "2024-09-12"
+    },
+    {
+      "rollNo": "24-ST-015",
+      "name": "Ayesha Siddiqui",
+      "department": "Software Engineering Technology",
+      "semester": "5th Semester",
+      "contact": "+92 321 8841205",
+      "email": "24-st-015@ptut.edu.pk",
+      "joinedDate": "2024-09-10"
+    },
+    {
+      "rollNo": "24-ST-038",
+      "name": "Bilal Ahmed Khan",
+      "department": "Software Engineering Technology",
+      "semester": "5th Semester",
+      "contact": "+92 333 9120456",
+      "email": "24-st-038@ptut.edu.pk",
+      "joinedDate": "2024-09-14"
+    },
+    {
+      "rollNo": "24-ST-051",
+      "name": "Fatima Zahra",
+      "department": "Software Engineering Technology",
+      "semester": "5th Semester",
+      "contact": "+92 300 7732198",
+      "email": "24-st-051@ptut.edu.pk",
+      "joinedDate": "2024-09-15"
+    },
+    {
+      "rollNo": "23-ST-104",
+      "name": "Usman Ali Raza",
+      "department": "Software Engineering Technology",
+      "semester": "7th Semester",
+      "contact": "+92 345 6623890",
+      "email": "23-st-104@ptut.edu.pk",
+      "joinedDate": "2023-09-18"
+    },
+    {
+      "rollNo": "24-CS-019",
+      "name": "Zainab Noor",
+      "department": "Computer Science & IT",
+      "semester": "5th Semester",
+      "contact": "+92 312 5589012",
+      "email": "24-cs-019@ptut.edu.pk",
+      "joinedDate": "2024-09-20"
+    },
+    {
+      "rollNo": "25-ST-009",
+      "name": "Hassan Mahmood",
+      "department": "Software Engineering Technology",
+      "semester": "3rd Semester",
+      "contact": "+92 304 3349182",
+      "email": "25-st-009@ptut.edu.pk",
+      "joinedDate": "2025-09-08"
+    }
+  ],
+  "books": [
+    { "id": "BK-101", "isbn": "978-0133943030", "title": "Software Engineering (10th Edition)", "author": "Ian Sommerville", "category": "Software Engineering", "totalCopies": 5, "availableCopies": 4, "shelfLocation": "Rack SE-01" },
+    { "id": "BK-102", "isbn": "978-0133970777", "title": "Fundamentals of Database Systems (7th Edition)", "author": "Ramez Elmasri & Shamkant B. Navathe", "category": "Database Systems", "totalCopies": 4, "availableCopies": 3, "shelfLocation": "Rack DB-02" },
+    { "id": "BK-103", "isbn": "978-0132350884", "title": "Clean Code: A Handbook of Agile Software Craftsmanship", "author": "Robert C. Martin", "category": "Software Engineering", "totalCopies": 4, "availableCopies": 4, "shelfLocation": "Rack SE-04" },
+    { "id": "BK-104", "isbn": "978-0262046305", "title": "Introduction to Algorithms (CLRS, 4th Edition)", "author": "Thomas H. Cormen, Charles E. Leiserson", "category": "Programming & Algorithms", "totalCopies": 3, "availableCopies": 1, "shelfLocation": "Rack PA-01" },
+    { "id": "BK-105", "isbn": "978-0134610993", "title": "Artificial Intelligence: A Modern Approach (4th Edition)", "author": "Stuart Russell & Peter Norvig", "category": "Artificial Intelligence", "totalCopies": 2, "availableCopies": 1, "shelfLocation": "Rack AI-01" },
+    { "id": "BK-106", "isbn": "978-1260247657", "title": "Database System Concepts (7th Edition)", "author": "Abraham Silberschatz & Henry F. Korth", "category": "Database Systems", "totalCopies": 3, "availableCopies": 3, "shelfLocation": "Rack DB-05" },
+    { "id": "BK-107", "isbn": "978-1119800361", "title": "Operating System Concepts (10th Edition)", "author": "Abraham Silberschatz, Peter B. Galvin", "category": "Operating Systems & Networks", "totalCopies": 4, "availableCopies": 3, "shelfLocation": "Rack OS-02" },
+    { "id": "BK-108", "isbn": "978-0133594140", "title": "Computer Networking: A Top-Down Approach (8th Edition)", "author": "James F. Kurose & Keith W. Ross", "category": "Operating Systems & Networks", "totalCopies": 3, "availableCopies": 3, "shelfLocation": "Rack OS-06" },
+    { "id": "BK-109", "isbn": "978-1259676512", "title": "Discrete Mathematics and Its Applications (8th Edition)", "author": "Kenneth H. Rosen", "category": "Mathematics & Discrete Structures", "totalCopies": 2, "availableCopies": 1, "shelfLocation": "Rack MT-03" },
+    { "id": "BK-110", "isbn": "978-0199402557", "title": "Pakistan: A Hard Country", "author": "Anatol Lieven", "category": "Pakistan & Islamic Studies", "totalCopies": 3, "availableCopies": 3, "shelfLocation": "Rack PK-01" },
+    { "id": "BK-111", "isbn": "978-1492082798", "title": "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow", "author": "Aurélien Géron", "category": "Artificial Intelligence", "totalCopies": 1, "availableCopies": 1, "shelfLocation": "Rack AI-04" },
+    { "id": "BK-112", "isbn": "978-0135957059", "title": "The Pragmatic Programmer (20th Anniversary Edition)", "author": "David Thomas & Andrew Hunt", "category": "Programming & Algorithms", "totalCopies": 3, "availableCopies": 3, "shelfLocation": "Rack PA-05" }
+  ]
+}
